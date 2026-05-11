@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - APEX Bharat</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            cyan: '#06B6D4',
+                            cyanDark: '#0891B2',
+                            slate: '#0F172A',
+                            slateLight: '#1E293B',
+                            gray: '#F8FAFC',
+                            white: '#FFFFFF'
+                        }
+                    },
+                    boxShadow: {
+                        'cyanGlow': '0 0 25px rgba(6, 182, 212, 0.4)',
+                        'cyanGlowIntense': '0 0 40px rgba(6, 182, 212, 0.6)',
+                        'softCard': '0 20px 40px -15px rgba(0,0,0,0.05)',
+                        'softCardHover': '0 30px 60px -15px rgba(6, 182, 212, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .btn-cyan {
+            background: linear-gradient(135deg, #06B6D4 0%, #0891B2 100%);
+            transition: all 0.4s ease;
+        }
+        .btn-cyan:hover {
+            box-shadow: 0 0 25px rgba(6, 182, 212, 0.5);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-brand-gray selection:bg-brand-cyan selection:text-white overflow-x-hidden">
+
+    <div class="fixed top-1/2 right-0 z-50 transform -translate-y-1/2 shadow-softCard rounded-l-xl overflow-hidden bg-white hover:bg-brand-cyan transition-all duration-300 group border border-gray-100">
+        <a href="https://wa.me/+919311806696?text=Hi" target="_blank" class="block p-3">
+            <img src="../images/what.png" alt="WhatsApp" class="w-8 h-8 object-contain transition-transform group-hover:scale-110">
+        </a>
+    </div>
+
+    <header class="fixed w-full top-0 z-40 transition-all duration-300 py-4 glass-nav" id="navbar">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="../index.html" class="flex-shrink-0 relative z-50">
+                    <img src="../images/logo.png" alt="APEX Bharat" class="h-14 w-auto object-contain">
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-white hover:text-brand-cyan focus:outline-none z-50 relative">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+                <nav class="hidden md:flex items-center space-x-10 font-heading font-medium text-xs uppercase tracking-widest text-gray-300 relative z-50">
+                    <a href="../index.html" class="hover:text-brand-cyan transition-colors">HOME</a>
+                    <a href="index.html" class="text-brand-cyan font-bold">About Us</a>
+                    <a href="../products/index.html" class="hover:text-brand-cyan transition-colors">Products</a>
+                    <a href="../contact-us/index.html" class="hover:text-brand-cyan transition-colors">Contact Us</a>
+                    <a href="../contact-us/index.html" class="btn-cyan text-white px-8 py-3 rounded-full font-bold shadow-cyanGlow">GET QUOTE</a>
+                </nav>
+            </div>
+        </div>
+        <div id="mobile-menu" class="fixed inset-0 bg-brand-slate z-40 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-white hover:text-brand-cyan">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="flex flex-col space-y-8 text-center font-heading font-bold text-2xl uppercase tracking-widest text-white">
+                <a href="../index.html" class="hover:text-brand-cyan transition-colors">HOME</a>
+                <a href="index.html" class="text-brand-cyan">About Us</a>
+                <a href="../products/index.html" class="hover:text-brand-cyan transition-colors">Products</a>
+                <a href="../contact-us/index.html" class="hover:text-brand-cyan transition-colors">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative pt-40 pb-20 bg-brand-slate overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="../images/welcome.jpg" alt="About Us" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-slate to-transparent"></div>
+        </div>
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center" data-aos="fade-up">
+            <h1 class="font-heading text-5xl md:text-7xl font-black text-white mb-4 uppercase tracking-wider">Our <span class="text-brand-cyan">Story</span></h1>
+            <div class="flex items-center justify-center space-x-3 text-xs font-medium text-gray-400 uppercase tracking-widest">
+                <a href="../index.html" class="hover:text-brand-cyan transition-colors">HOME</a>
+                <span class="text-brand-cyan">•</span>
+                <span class="text-white">About Us</span>
+            </div>
+        </div>
+    </section>
+
+    <main class="flex-grow py-24 bg-white relative">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-gray rounded-full blur-[100px] -mt-20 -mr-20 pointer-events-none"></div>
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-6xl relative z-10">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div data-aos="fade-right">
+                    <h3 class="text-brand-cyan font-bold tracking-[0.2em] uppercase text-xs mb-3">APEX Bharat</h3>
+                    <h2 class="font-heading text-4xl md:text-5xl font-black text-brand-slate mb-8 leading-tight">Pioneers in Industrial Heating</h2>
+                    
+                    <div class="space-y-6 text-lg text-gray-500 font-light leading-relaxed">
+                        <p class="font-medium text-brand-slate text-xl">We engineer next-generation Cartridge Heaters, Thermocouples, Coil Heaters, Nozzle Heaters, Tubular Heaters, and Advanced Infrared Solutions.</p>
+                        
+                        <p>Through relentless innovation, we have exponentially grown our manufacturing capabilities and technical prowess. We operate on a customer-oriented business model that prioritizes precision. Today, we house cutting-edge machining, shaping, and finishing facilities entirely in-house.</p>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left" class="relative">
+                    <div class="absolute inset-0 bg-brand-cyan rounded-3xl transform translate-x-6 translate-y-6 opacity-20 blur-sm"></div>
+                    <img src="../images/welcome.jpg" alt="Manufacturing Facility" class="rounded-3xl shadow-softCardHover relative z-10 w-full h-[500px] object-cover border border-gray-100">
+                </div>
+            </div>
+
+            <div class="mt-32 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div data-aos="fade-right" class="order-2 lg:order-1 relative">
+                    <div class="absolute inset-0 bg-brand-slate rounded-3xl transform -translate-x-6 translate-y-6 opacity-10 blur-sm"></div>
+                    <img src="../images/bannerimg.jpg" alt="R&D Lab" class="rounded-3xl shadow-softCardHover relative z-10 w-full h-[500px] object-cover border border-gray-100">
+                </div>
+
+                <div data-aos="fade-left" class="order-1 lg:order-2">
+                    <h3 class="text-brand-cyan font-bold tracking-[0.2em] uppercase text-xs mb-3">Infrastructure</h3>
+                    <h2 class="font-heading text-4xl md:text-5xl font-black text-brand-slate mb-8 leading-tight">State-of-the-Art Facilities</h2>
+                    <div class="space-y-8 text-lg text-gray-500 font-light leading-relaxed">
+                        <p>Our infrastructure combines an advanced manufacturing plant, a dedicated Research & Development center, and an exhaustive Testing Lab—all under one roof. We have engineered thousands of bespoke industrial heating solutions that deliver uncompromised performance.</p>
+                        
+                        <div class="relative pl-8 py-2">
+                            <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-brand-cyan to-transparent rounded-full"></div>
+                            <blockquote class="italic text-brand-slate font-medium text-xl">
+                                "Committed to absolute customer satisfaction through continuous, aggressive improvements in our Products, Processes, and People."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="relative bg-[#05080f] pt-20 pb-10 border-t border-white/5">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div data-aos="fade-up" data-aos-delay="0">
+                    <a href="../index.html" class="inline-block mb-6">
+                        <img src="../images/logo.png" alt="APEX Bharat" class="h-12 w-auto">
+                    </a>
+                    <p class="text-gray-500 text-sm leading-relaxed font-light">Leading Manufacturer and Supplier of high-quality heating elements for industrial processing worldwide.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="font-heading font-bold text-white uppercase tracking-widest text-xs mb-6 pb-4 border-b border-white/10">Quick Links</h4>
+                    <ul class="space-y-4 font-medium text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-brand-cyan transition-colors flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-gray-600 mr-3"></span> HOME</a></li>
+                        <li><a href="index.html" class="hover:text-brand-cyan transition-colors flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-brand-cyan mr-3"></span> About Us</a></li>
+                        <li><a href="../products/index.html" class="hover:text-brand-cyan transition-colors flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-gray-600 mr-3"></span> Products</a></li>
+                        <li><a href="../contact-us/index.html" class="hover:text-brand-cyan transition-colors flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-gray-600 mr-3"></span> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="lg:col-span-2" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="font-heading font-bold text-white uppercase tracking-widest text-xs mb-6 pb-4 border-b border-white/10">Global Reach</h4>
+                    <address class="not-italic text-sm text-gray-400 leading-relaxed font-light flex flex-col sm:flex-row gap-10">
+                        <div class="flex-1 space-y-5">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-cyan mt-1 mr-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                <span>139-140 C, Nyay Khand-2, Indirapuram,<br>Ghaziabad Uttar Pradesh - 201014, India</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 space-y-5">
+                            <div class="flex items-center group">
+                                <svg class="w-5 h-5 text-brand-cyan mr-4 shrink-0 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                <span>+91-9311806696 | +91-9555773741</span>
+                            </div>
+                            <div class="flex items-center group">
+                                <svg class="w-5 h-5 text-brand-cyan mr-4 shrink-0 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                <a href="mailto:info@apexbharatheat.com" class="hover:text-brand-cyan transition-colors">info@apexbharatheat.com</a>
+                            </div>
+                        </div>
+                    </address>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/5 flex justify-between items-center text-xs text-gray-600 font-medium">
+                <p>© 2023 APEX BHARAT. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 100 });
+        const btn = document.getElementById('mobile-menu-btn');
+        const closeBtn = document.getElementById('close-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.remove('translate-x-full'));
+        closeBtn.addEventListener('click', () => menu.classList.add('translate-x-full'));
+    </script>
+</body>
+</html>
